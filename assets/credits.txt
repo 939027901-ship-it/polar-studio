@@ -1,0 +1,70 @@
+赵月的工作室　·　素材与授权
+
+建筑与场景
+建筑意向图由赵月提供，供造型、色彩和材质参考。网站不加载这些参考图片。
+冰湖场景中的北极熊、倒影、破冰粒子与指针光实时渲染。
+工作室的六个视图共用一个观察点，可在固定焦距下水平转动 360°。
+北极熊的步态、跳跃、毛发、脚印和雪粒由代码驱动。
+冰面纹理　ambientCG 的 Ice 003，颜色和法线贴图，CC0。
+https://ambientcg.com/a/Ice003
+https://ambientcg.com/license
+冰壶对弈的投壶、碰撞、擦冰、计分、模型及着色器为本站实现。
+随听收录七首完整录音，音乐人、曲目链接和逐首授权见 music/credits.txt。
+
+交互与空间参考
+Arsh Khachatrian　https://arshkhachatrian.com/
+Daniel Yesung　https://www.danielyesung.com/
+Entroparc　https://www.entroparc.com/
+Igloo　https://www.igloo.inc/
+Messenger　https://messenger.abeto.co/
+开场交互参考　https://why.zero.university/
+光照与折射参考　https://tympanus.net/codrops/2025/03/13/warping-3d-text-inside-a-glass-torus/
+United Visual Artists　https://www.uva.co.uk/features/bach-studies
+Es Devlin　https://esdevlin.com/search/stage
+
+北极熊模型
+Polar Bear　Mint　https://mint.gg/free-3d-models/polar-bear
+CC0 1.0　https://creativecommons.org/publicdomain/zero/1.0/
+在本站中重新调整体型、姿态、表面材质与动作权重。
+
+地表与环境光
+Poly Haven　CC0　https://polyhaven.com/license
+雪面底色与法线　https://polyhaven.com/a/snow_03
+积雪细节　https://polyhaven.com/a/snow_01
+岩层颜色与法线　https://polyhaven.com/a/rocky_terrain
+雪地环境光　https://polyhaven.com/a/snowy_hillside_02
+纹理经过尺寸和格式优化，由着色器按地形与坡度混合。
+
+吉他模型
+Yamaha F310 Acoustic Guitar Lowpoly，Ivan_WSK
+https://sketchfab.com/3d-models/yamaha-f310-acoustic-guitar-lowpoly-f06aadc646e74388a79c1c1f8011a9de
+Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+模型通过参考站公开的 glTF 获取。本站解压网格，调整大小、光照与位置并添加了物理交互。
+
+字体与开源组件
+Noto Serif SC 与 Noto Sans SC 子集、Jost、Inter、Playfair Display、Anton，SIL Open Font License 1.1。许可文件在 assets/vendor 目录下。
+首页拼音使用 Anton，https://fonts.google.com/specimen/Anton
+Three.js r177　MIT　assets/vendor/THREE-LICENSE.txt
+cannon-es 0.20.0　MIT　assets/vendor/CANNON-LICENSE.txt
+meshoptimizer　MIT　assets/vendor/meshoptimizer-LICENSE.txt
+
+图片和声音
+肖像来自赵月提供的简历。
+舞美作品集中的效果图、模型照片、剧照和概念图由赵月提供。摄影署名以原图为准。
+破冰、入水和冰壶碰撞音效由 Web Audio 实时合成。
+
+视觉研究与示例
+影像典藏中 45 幅摄影作品来自 Unsplash，摄影师与原作页详见 photography/credits.txt。
+其余 574 幅选自维基共享资源，作者、原始文件名、原作页和逐幅许可详见 photography/commons.txt。
+https://unsplash.com/license
+金标视觉库另收录 51 幅 Pexels 摄影作品，可在放大页查看对应的原作链接。倾斜、偏色、改色与画面质检效果只用于教学对照，可切回原片。
+https://www.pexels.com/license/
+动态样例使用本站渲染的 113 段视频，单段 240 帧，60 帧/秒。
+绘画技法以灯塔和缆车为共同题材，对照不同画法。表格与图表使用自编评测样本。自动化复核的演示分数均为虚构。
+金标视觉库的「标注说明」列出了相关参考资料。
+https://shotdeck.com/
+https://vchitect.github.io/VBench-project/
+https://arxiv.org/abs/2307.06350
+https://video-mme.github.io/
+https://www.zaha-hadid.com/architecture/shenzhen-science-technology-museum/

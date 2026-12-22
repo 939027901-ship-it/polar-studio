@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://939027901-ship-it.github.io/polar-studio/sitemap.xml

@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eaf4fb">
+<title>赵月 · 极地工作室 | Polar Studio</title>
+<meta name="description" content="在冰湖上和北极熊一起破冰，走进能环视的工作室，调度舞台灯光。探索赵月的舞美作品、摄影与多模态视觉评测。">
+<link rel="canonical" href="https://939027901-ship-it.github.io/polar-studio/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://939027901-ship-it.github.io/polar-studio/">
+<meta property="og:title" content="Polar Studio · 赵月的极地工作室">
+<meta property="og:description" content="在冰湖上和北极熊一起破冰，走进能环视的工作室，调度舞台灯光。探索赵月的舞美作品、摄影与多模态视觉评测。">
+<meta property="og:image" content="https://939027901-ship-it.github.io/polar-studio/cover.jpg">
+<meta property="og:image:alt" content="雪山下的极地工作室与冰湖上的北极熊">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Polar Studio · 赵月的极地工作室">
+<meta name="twitter:description" content="在冰湖上和北极熊一起破冰，走进能环视的工作室，调度舞台灯光。探索赵月的舞美作品、摄影与多模态视觉评测。">
+<meta name="twitter:image" content="https://939027901-ship-it.github.io/polar-studio/cover.jpg">
+<link rel="preload" as="image" href="assets/polar/city.webp" fetchpriority="high">
+<link rel="icon" type="image/svg+xml" href="assets/polar/peak.svg">
+<link rel="stylesheet" href="polar.css?v=141">
+<link rel="stylesheet" href="assets/polar/exhibitions.css?v=139" media="screen">
+<link rel="stylesheet" href="assets/polar/stage.css?v=139" media="screen">
+<script defer src="assets/portfolio.js?v=141"></script>
+<script defer src="assets/coast.js?v=141"></script>
+<script>if(/^https?:$/.test(location.protocol)&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const sheet=document.createElement('style');sheet.textContent='@view-transition{navigation:auto}';document.head.appendChild(sheet)}</script>
+</head>
+<body>
+<script>if(!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.body.classList.add('intro');window.introTimer=setTimeout(()=>document.body.classList.remove('intro','revealing'),4900)}</script>
+<header class="mast">
+  <a class="brand" href="#home" aria-label="赵月，回到冰湖"><img src="assets/polar/peak.svg" alt="" width="48" height="32"><b>赵月</b></a>
+  <nav id="links" aria-label="主导航">
+    <a href="#work" data-ink="工作项目">工作项目</a><a href="#atlas" data-ink="金标视觉库">金标视觉库</a><a href="#automation" data-ink="自动化">自动化</a><a href="#gallery" data-ink="影像典藏">影像典藏</a><a href="#stage" data-ink="舞美作品集">舞美作品集</a><a href="#about" data-ink="关于我">关于我</a>
+  </nav>
+  <div class="tools">
+    <button id="sun-dial" aria-expanded="false" aria-label="光影与画质" aria-controls="sun-panel" title="光影与画质">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.25"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5m0-14.2-1.5 1.5M6.4 17.6l-1.5 1.5"/></svg><span>晴昼</span>
+    </button>
+    <button id="sound" title="随听" aria-label="随听" aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></button>
+    <button id="size" aria-label="全屏浏览" title="全屏浏览"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+    <button id="menu" aria-label="菜单" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+  </div>
+</header>
+<aside id="sun-panel" hidden aria-label="光影与画质">
+  <div class="phases">
+    <button data-hour="0" aria-pressed="true">晴昼</button>
+    <button data-hour="1" aria-pressed="false">夕照</button>
+    <button data-hour="2" aria-pressed="false">极夜</button>
+  </div>
+  <div class="daytrack">
+    <input id="sun-path" type="range" min="0" max="200" value="0" aria-label="滑动改变时段">
+    <button id="sun-play" aria-label="自动流转" aria-pressed="false" title="自动流转"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l12 8-12 8Z"/><path d="M8 5v14m8-14v14"/></svg></button>
+  </div>
+  <label class="snowtrack" for="snow-air">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22M2.5 6.5l19 11M2.5 17.5l19-11M9 3l3 3 3-3M9 21l3-3 3 3M2.8 10.2l4-1-1-4M21.2 13.8l-4 1 1 4M5.8 18.8l1-4-4-1M18.2 5.2l-1 4 4 1"/></svg>
+    <span>风雪</span><input id="snow-air" type="range" min="0" max="100" value="75" aria-label="风雪强度"><output for="snow-air">风雪</output>
+  </label>
+  <div class="quality-panel">
+    <div class="quality-row">
+      <span>画质</span>
+      <div role="group" aria-label="渲染分辨率">
+        <button data-render="2560" aria-pressed="false" title="2K · 2560 × 1440">2K</button>
+        <button data-render="3840" aria-pressed="true" title="4K · 3840 × 2160">4K</button>
+      </div>
+      <button id="detail-compare" aria-pressed="false" aria-controls="compare-split" title="左右拖动，对照原纹理与细节重建">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M9 5H3v14h6m6 0h6V5h-6M16 15l4-4m-5 0 5-5"/></svg>对比
+      </button>
+    </div>
+    <label class="snowtrack" for="detail-gain">
+      <span>细节</span><input id="detail-gain" type="range" min="0" max="100" value="100" aria-label="细节重建强度"><output for="detail-gain">100%</output>
+    </label>
+    <div class="resolution-note"><span>渲染尺寸 <output id="render-size"></output></span><button id="quality-reset">恢复默认</button></div>
+  </div>
+</aside>
+<div id="compare-split" hidden>
+  <div id="compare-line" role="slider" tabindex="0" aria-label="原纹理与细节重建的分界线" aria-valuemin="5" aria-valuemax="95" aria-valuenow="50">
+    <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5m8 0 5-5-5-5"/></svg></span>
+  </div>
+  <div class="compare-caption"><span>原纹理</span><span>细节重建</span><button id="end-compare" aria-label="退出对比" title="退出对比"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+</div>
+<aside id="soundboard" aria-label="音乐选择" hidden data-sound></aside>
+<main id="polar">
+  <div class="landing" aria-hidden="true"></div><div class="landing" aria-hidden="true"></div>
+  <div class="stage-frame">
+  <section id="shore" aria-label="冰湖">
+    <picture class="vista"><img class="land" src="assets/polar/city.webp" width="1672" height="941" alt="冰川和湖对岸的白色环形研究站" fetchpriority="high"></picture>
+    <canvas id="glacier" aria-hidden="true"></canvas>
+    <div class="imprint" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div id="glint" aria-hidden="true"></div>
+    <div class="hero-text">
+      <div class="title-plate">
+        <h1 aria-label="赵月">
+          <svg class="signature" viewBox="270 83 1070 800" aria-hidden="true" focusable="false">
+            <defs>
+              <g id="script-ink">
+              <path d="M428 328 Q456 333 492 312 C530 293 577 263 584 254 L561 226 Q608 248 607 254 Q608 258 591 269 C557 291 493 336 464 357 Q456 363 450 355 Q436 342 428 328Z"/>
+              <path d="M536 148 Q557 149 574 160 Q578 164 572 176 C555 210 548 292 537 357 Q533 388 525 403 C532 342 537 261 539 204 Q541 158 536 148Z"/>
+              <path d="M291 518 C339 509 431 450 493 418 Q566 376 590 348 Q608 352 622 367 C618 373 604 377 584 382 C517 403 395 478 329 544 Q304 543 291 518Z"/>
+              <path d="M556 393 Q583 406 577 421 Q561 472 557 556 L538 551 C547 487 553 447 556 393Z"/>
+              <path d="M544 503 Q571 483 583 462 Q594 455 613 470 Q597 478 585 481 L552 507Z"/>
+              <path d="M602 367 C530 415 506 482 465 552 Q426 619 367 664 C427 639 459 591 483 544 C523 465 539 411 612 374Z"/>
+              <path d="M416 589 C491 515 527 545 646 560 C704 567 733 588 810 568 Q874 549 949 542 C863 557 800 610 740 616 Q714 620 675 604 C568 565 495 514 416 589Z"/>
+              <path d="M745 259 Q781 268 793 293 Q786 307 781 313 C748 380 716 455 619 517 Q707 432 746 306 Q752 287 745 259Z"/>
+              <path d="M636 373 C705 379 750 432 798 457 Q810 474 796 494 Q774 481 765 467 C726 422 690 394 636 373Z"/>
+              <path d="M1107 212 Q1128 205 1148 231 C1128 251 1123 281 1115 315 C1087 433 1041 549 955 641 C1022 544 1079 376 1103 251 Q1109 221 1107 212Z"/>
+              <path d="M1064 204 C1110 213 1200 135 1228 109 Q1240 104 1256 122 L1266 137 C1228 128 1186 164 1141 189 Q1087 224 1074 218Z"/>
+              <path d="M1228 111 Q1243 100 1278 127 Q1289 136 1274 149 Q1251 176 1249 237 C1230 419 1214 684 1223 804 Q1225 844 1200 861 C1194 845 1169 811 1146 791 Q1179 810 1198 811 C1212 802 1219 471 1212 316 Q1209 193 1228 111Z"/>
+              <path d="M1116 321 Q1162 268 1181 253 Q1192 249 1206 269 Q1209 274 1196 281 L1144 316 L1177 279 Q1150 293 1116 321Z"/>
+              <path d="M1090 401 C1126 396 1194 341 1315 321 C1224 346 1189 373 1121 421 Q1115 426 1107 418Z"/>
+              </g>
+              <mask id="pen-run" maskUnits="userSpaceOnUse" x="0" y="0" width="1500" height="960">
+                <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+                <path pathLength="1" style="--at:0ms;--span:129ms" stroke-width="72" d="M423 338 Q487 332 601 255 L551 219"/>
+                <path pathLength="1" style="--at:57ms;--span:137ms" stroke-width="51" d="M553 140 Q545 178 543 260 L529 412"/>
+                <path pathLength="1" style="--at:157ms;--span:172ms" stroke-width="62" d="M288 533 Q363 502 522 415 L621 360"/>
+                <path pathLength="1" style="--at:267ms;--span:102ms" stroke-width="54" d="M556 391 Q565 427 549 573"/>
+                <path pathLength="1" style="--at:333ms;--span:86ms" stroke-width="55" d="M540 505 L605 462"/>
+                <path pathLength="1" style="--at:365ms;--span:149ms" stroke-width="51" d="M615 362 Q539 412 467 562 Q411 634 356 664"/>
+                <path pathLength="1" style="--at:465ms;--span:215ms" stroke-width="78" d="M408 591 Q476 539 512 548 C644 569 691 622 797 585 Q873 549 952 540"/>
+                <path pathLength="1" style="--at:520ms;--span:128ms" stroke-width="63" d="M758 251 Q755 326 712 407 Q688 453 620 514"/>
+                <path pathLength="1" style="--at:601ms;--span:121ms" stroke-width="63" d="M631 373 Q705 384 801 483"/>
+                <path pathLength="1" style="--at:652ms;--span:201ms" stroke-width="60" d="M1126 202 Q1105 429 962 633"/>
+                <path pathLength="1" style="--at:768ms;--span:139ms" stroke-width="74" d="M1060 212 C1133 218 1217 104 1245 123"/>
+                <path pathLength="1" style="--at:843ms;--span:376ms" stroke-width="76" d="M1239 108 C1278 124 1232 167 1232 420 Q1230 738 1212 813 L1194 857 L1149 804"/>
+                <path pathLength="1" style="--at:932ms;--span:114ms" stroke-width="50" d="M1112 329 Q1167 275 1200 264 L1154 322"/>
+                <path pathLength="1" style="--at:1029ms;--span:115ms" stroke-width="68" d="M1093 410 C1168 378 1234 337 1322 320"/>
+                </g>
+                <rect class="ink-settle" width="1500" height="960" fill="#fff"/>
+              </mask>
+              <linearGradient id="lake-ink" gradientUnits="userSpaceOnUse" x1="602" y1="110" x2="757" y2="560" spreadMethod="reflect">
+                <stop stop-color="#2d5076"/><stop offset=".18" stop-color="#396c94"/>
+                <stop offset=".36" stop-color="#5ca9d4"/><stop offset=".49" stop-color="#417aa4"/>
+                <stop offset=".61" stop-color="#2c557a"/><stop offset=".75" stop-color="#38668e"/>
+                <stop offset=".94" stop-color="#57a2cf"/><stop offset="1" stop-color="#78c3e7"/>
+              </linearGradient>
+              <pattern id="lake-reflect" patternUnits="userSpaceOnUse" x="0" y="0" width="1500" height="970">
+                <image href="assets/polar/city.webp" x="-470" width="1990" height="980" preserveAspectRatio="xMidYMid slice"/>
+              </pattern>
+              <linearGradient id="sky-lip" gradientUnits="userSpaceOnUse" x1="-212" y1="-75" x2="212" y2="75" gradientTransform="translate(650 425)">
+                <stop stop-color="#4ac6ff" stop-opacity="0"/><stop offset=".38" stop-color="#43caff" stop-opacity=".47"/>
+                <stop offset=".51" stop-color="#e9ffff" stop-opacity=".79"/><stop offset=".58" stop-color="#77ddff" stop-opacity=".55"/>
+                <stop offset="1" stop-color="#228dda" stop-opacity="0"/>
+              </linearGradient>
+              <radialGradient id="lit-ink" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="186">
+                <stop stop-color="white"/><stop offset=".13" stop-color="#f5ffff"/>
+                <stop offset=".31" stop-color="#8beaff"/><stop offset=".55" stop-color="#35b8f6" stop-opacity=".87"/>
+                <stop offset="1" stop-color="#0580d7" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="ink-west" href="#lit-ink"/>
+              <radialGradient id="ink-east" href="#lit-ink"/>
+              <radialGradient id="ink-touch" href="#lit-ink"/>
+              <radialGradient id="ice-bloom">
+                <stop stop-color="white"/><stop offset=".11" stop-color="#fcffff" stop-opacity=".98"/>
+                <stop offset=".24" stop-color="#e3fcff" stop-opacity=".85"/><stop offset=".46" stop-color="#76d6ff" stop-opacity=".34"/>
+                <stop offset=".72" stop-color="#459efe" stop-opacity=".10"/><stop offset="1" stop-color="#158dff" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="ice-gleam">
+                <stop stop-color="white"/><stop offset=".22" stop-color="#fff" stop-opacity=".95"/>
+                <stop offset=".59" stop-color="#e6fdff" stop-opacity=".58"/><stop offset="1" stop-color="#cbf9ff" stop-opacity="0"/>
+              </radialGradient>
+              <g id="ink-halo">
+                <ellipse rx="149" ry="113" fill="url(#ice-bloom)"/>
+                <ellipse rx="202" ry="18" fill="url(#ice-bloom)" opacity=".66"/>
+                <g fill="url(#ice-gleam)">
+                  <ellipse rx="179" ry="3.1"/>
+                  <ellipse rx="3" ry="56" transform="rotate(12)" opacity=".84"/>
+                  <ellipse rx="51" ry="13"/>
+                </g>
+              </g>
+            </defs>
+            <g mask="url(#pen-run)" stroke="none">
+              <use href="#script-ink" fill="url(#lake-ink)" stroke="#2a5c86" stroke-width="2.7" stroke-opacity=".46" paint-order="stroke fill"/>
+              <use href="#script-ink" class="ice-image" fill="url(#lake-reflect)"/>
+              <use href="#script-ink" fill="url(#sky-lip)"/>
+              <g class="ink-lights" opacity="0" pointer-events="none">
+                <g><use href="#script-ink" fill="url(#ink-west)"/><use href="#ink-halo"/></g>
+                <g><use href="#script-ink" fill="url(#ink-east)"/><use href="#ink-halo"/></g>
+                <g><use href="#script-ink" fill="url(#ink-touch)"/><use href="#ink-halo"/></g>
+              </g>
+            </g>
+          </svg>
+        </h1>
+        <span class="roman" data-reflection="Zhao Yue" aria-hidden="true">Zhao Yue</span>
+      </div>
+      <a href="#work" class="byline" aria-label="多模态 AI 训练师，查看工作项目">
+        <span>多模态</span><em>AI</em><span>训练师</span><i aria-hidden="true"></i>
+        <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 19 19 3M7 3h12v12"/></svg>
+      </a>
+    </div>
+    <canvas class="ice-caustic" aria-hidden="true" hidden></canvas>
+    <a href="#studio" class="beacon" tabindex="-1" aria-label="从建筑进入工作室"></a>
+    <div class="base">
+      <button id="encore"><svg viewBox="0 0 24 24"><path d="M4 6v5h5M4.4 10A8 8 0 1 1 5 16"/><path d="m10 9 5 3-5 3z"/></svg>重播开场</button>
+      <a class="scroll" href="#studio">
+        <span class="scroll-title">进入工作室<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 19 19 3M7 3h12v12"/></svg></span>
+        <span class="scroll-hint"><span class="scroll-wheel">点击建筑或向下滚动</span><span class="scroll-swipe">轻触建筑或上滑</span></span>
+      </a>
+      <div class="lake-tools">
+        <span class="lake-note">方向键移动</span>
+        <button id="fish" type="button" aria-keyshortcuts="Space" aria-label="北极熊破冰捕鱼，点击或按空格" title="点击北极熊或按空格"><svg viewBox="0 0 28 24" aria-hidden="true"><path d="M2 12Q10 2 20 10L26 6Q24 12 26 18L20 14Q10 22 2 12ZM8 7.8Q13 12 8 16.2"/><circle cx="6.6" cy="11.5" r=".6"/></svg><span>破冰捕鱼</span><kbd>空格</kbd></button>
+        <a class="play-curl" href="#curl"><svg viewBox="0 0 28 24"><ellipse cx="14" cy="12" rx="11" ry="4.3"/><path d="M3 12v4c0 6 22 6 22 0v-4M14 11V7q0-3-3-3H6"/></svg>冰壶对弈</a>
+      </div>
+    </div>
+  </section>
+  <section id="loft" aria-label="工作室">
+    <div id="panorama" role="group" tabindex="-1" aria-label="拖动环视或用左右方向键转身，点击望远镜拉近窗景，双击空白处回正">
+      <img id="studio-south" src="assets/polar/studio-south.webp" alt="背向工作台的玻璃门通向湖面" width="1672" height="941" draggable="false">
+      <img id="studio-southwest" src="assets/polar/studio-southwest.webp" alt="木质档案柜上陈列着石材、金属与玻璃样板" width="1672" height="941" draggable="false">
+      <img id="studio-southeast" src="assets/polar/studio-southeast.webp" alt="弧形楼梯通向夹层" width="1672" height="941" draggable="false">
+      <img id="studio-west" src="assets/polar/studio-west.webp" alt="左侧湖景阅读区和天文望远镜" width="1672" height="941" draggable="false">
+      <img id="studio-east" src="assets/polar/studio-east.webp" alt="工作室右侧的舞台上，月轮与绢幕悬在层山和小舟上方" width="1672" height="941" draggable="false">
+      <img id="room-photo" src="assets/polar/studio.webp" alt="正面是冰湖工作台、建筑模型和影像墙" width="1672" height="941" draggable="false" fetchpriority="high">
+      <canvas id="room-light" aria-hidden="true"></canvas>
+      <button type="button" id="floe-bear" aria-label="和窗外的北极熊打招呼" hidden></button>
+      <button type="button" id="floe-basket" aria-label="让北极熊从鱼篓里拿鱼，捧起时再按一次看颠鱼" hidden></button>
+      <div class="room-sun" aria-hidden="true"><i></i><b></b></div>
+    </div>
+    <div class="atrial-glass" aria-hidden="true"></div>
+    <div id="destinations">
+      <button id="desk-lamp" data-prop="lamp" aria-pressed="true" aria-label="工作台灯" title="关台灯" hidden><svg viewBox="0 0 24 24"><path d="M8.5 15.5a6.5 6.5 0 1 1 7 0l-1 2h-5zM10 21h4"/></svg></button>
+      <button id="scope" data-prop="scope" aria-pressed="false" aria-label="拉近窗景" title="拉近窗景" hidden><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5M7.5 10.5h6M10.5 7.5v6"/></svg></button>
+      <a data-art="work" href="#work" hidden><i></i><span>工作项目</span></a>
+      <a data-art="automation" href="#automation" hidden><i></i><span>自动化</span></a>
+      <a data-art="materials" href="#atlas/material" hidden><i></i><span>材质评测</span></a>
+      <a data-art="home" href="#home" hidden><i></i><span>返回冰湖</span></a>
+      <a data-art="stage" href="#stage" hidden><i></i><span>舞美作品集</span></a>
+      <a data-art="about" href="#about" hidden><i></i><span>个人简历</span></a>
+      <a data-art="gallery" href="#gallery" hidden><i></i><span>影像典藏</span></a>
+      <a data-art="atlas" href="#atlas" hidden><i></i><span>金标视觉库</span></a>
+    </div>
+    <div class="base">
+      <a href="#home"><svg viewBox="0 0 24 24"><path d="m3 15 9-8 9 8"/></svg>返回冰湖</a>
+      <button id="tour" aria-pressed="false" aria-label="自动环视" title="自动环视"><svg viewBox="0 0 28 24" aria-hidden="true"><path d="M6 7c-7 3-6 10 6 11m-4-4 4 4-5 2M21 8c9 4 5 9-4 10"/><path d="M11 3v10l8-5Z"/><path d="M12 4v8m5-8v8"/></svg><span>自动环视</span></button>
+      <div class="railroom">
+        <button id="turnL" aria-label="向左看" title="向左看"><svg viewBox="0 0 32 20"><path d="M31 10H1l8-8M1 10l8 8"/></svg></button>
+        <button id="reset" aria-label="回到正面" title="双击画面或按 R 回正"><span>拖动环视</span><i></i></button>
+        <button id="turnR" aria-label="向右看" title="向右看"><svg viewBox="0 0 32 20"><path d="M1 10h30l-8-8m8 8-8 8"/></svg></button>
+      </div>
+      <div class="desk-actions">
+        <button id="model-view" aria-pressed="false" title="拉近舞台，移动鼠标调度四盏灯，按住让两盏主灯聚光">舞台近景</button><a id="stage-entry" href="#stage">舞美作品集<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><button id="labels" aria-pressed="false">隐藏标记</button>
+      </div>
+    </div>
+  </section>
+  </div>
+</main>
+<div id="race" hidden></div><div id="voyage" aria-live="polite"></div>
+<main id="page" hidden></main>
+<dialog id="viewer" aria-label="查看详情"></dialog>
+<div id="notice" role="status"></div>
+<noscript>请启用 JavaScript 查看互动作品集。<a href="mailto:939027901@qq.com">给赵月写信</a></noscript>
+</body>
+</html>
