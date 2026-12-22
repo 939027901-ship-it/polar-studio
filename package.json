@@ -1,0 +1,17 @@
+{
+  "name": "polar-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild lab/scene.js --bundle --minify --target=es2020 --legal-comments=inline --outfile=lab/demo.js && node -e \"require('node:fs').copyFileSync('assets/ice/bear.glb','lab/bear.glb')\"",
+    "start": "npm run build && node tools/serve-lab.mjs",
+    "test": "node tools/verify-guide.mjs && node tools/verify-fishing.mjs && node tools/verify-window.mjs && node tools/verify-curl.mjs"
+  },
+  "dependencies": {
+    "three": "0.177.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.9"
+  }
+}

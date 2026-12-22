@@ -1,0 +1,5 @@
+node_modules/
+lab/demo.js
+lab/bear.glb
+.DS_Store
+Thumbs.db
