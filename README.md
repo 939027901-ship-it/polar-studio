@@ -1,44 +1,57 @@
 <div align="center">
 
-# Polar Studio · 极地工作室
+# Polar Studio
 
-**一片能走进去的冰湖，一座可以亲手打光的剧场。**
+[**走进极地工作室 ↗**](https://939027901-ship-it.github.io/polar-studio/#studio)　[室内图集](docs/studio.md)　[English](#english)
 
-An interactive Arctic portfolio by Zhao Yue. Step onto the lake, light a stage and meet the bear at the window.
-
-[**进入冰湖 · Visit the studio**](https://939027901-ship-it.github.io/polar-studio/)　 /　 [**旋转模型 · Motion demo**](https://939027901-ship-it.github.io/polar-studio/lab/)　 /　 [离线版 · Download](https://github.com/939027901-ship-it/polar-studio/releases/latest)　 /　 [English](#english)
-
-[![一只北极熊捧起鱼，抛向空中再用两只前掌接住。点击前往工作室观景窗。](docs/window.gif)](https://939027901-ship-it.github.io/polar-studio/#studio/window)
+[![工作室全景。左侧是雪山前的弧形工作台，右侧是建筑模型、影像墙与沙发。点击进入工作室。](docs/studio.jpg)](https://939027901-ship-it.github.io/polar-studio/#studio)
 
 </div>
 
-## 从窗外的熊开始
+我是赵月。我把舞美设计和多模态视觉评测作品放进了这间临湖工作室。进门后左右拖动，或点「自动环视」，就能从窗边的工作台一路看到月光下的舞台。
 
-在[工作室的观景窗](https://939027901-ship-it.github.io/polar-studio/#studio/window)点一下望远镜，再点熊右手边的鱼篓。它会把鱼捧给你看。这时再点一下熊，它会临时加一段抛接。
+<p align="center">
+  <a href="https://939027901-ship-it.github.io/polar-studio/#work"><img src="docs/workbench.jpg" width="49%" alt="晨光从雪山照进工作台，点击查看工作项目"></a>
+  <a href="https://939027901-ship-it.github.io/polar-studio/#gallery"><img src="docs/gallery.jpg" width="49%" alt="沙发背后的八幅极地影像与灯下的样片，点击进入影像典藏"></a>
+</p>
+
+**窗边的工作台**　点显示器看[工作项目](https://939027901-ship-it.github.io/polar-studio/#work)，点平板看[自动化工具](https://939027901-ship-it.github.io/polar-studio/#automation)。书架前的白色模型里藏着[我的简历](https://939027901-ship-it.github.io/polar-studio/#about)。
+
+**沙发后的影像墙**　在[影像典藏](https://939027901-ship-it.github.io/polar-studio/#gallery)选一张照片看光影分析。墙下的[金标视觉库](https://939027901-ship-it.github.io/polar-studio/#atlas)收录了 335 个视觉要点，可以在同一张照片上切换三分法和黄金分割网格。
+
+## 一张绘图桌，一座剧场
+
+<p align="center">
+  <a href="https://939027901-ship-it.github.io/polar-studio/#studio/stage"><img src="docs/theater.jpg" width="49%" alt="从沙发看向绘图桌，月下舞台嵌在木质台口里。点击拉近舞台。"></a>
+  <a href="docs/studio.md"><img src="docs/staircase.jpg" width="49%" alt="沿台口右侧的弧墙转向旋梯，点击浏览八幅室内图景"></a>
+</p>
+
+[拉近舞台](https://939027901-ship-it.github.io/polar-studio/#studio/stage)，移动指针调度四盏灯，按住聚光。试着把光从侧幕移向远山，看看哪一层山先亮起来。
+
+[![舞台近景。月轮与绢幕悬在层山之间，渔灯在水面投下一道金色倒影。](docs/stage.jpg)](https://939027901-ship-it.github.io/polar-studio/#studio/stage)
+
+在[舞美作品集](https://939027901-ship-it.github.io/polar-studio/#stage)里，从《农庄馆客人》开始，看同一座玻璃房子如何在正面光与逆光里变换空间。
+
+## 望远镜旁的访客
+
+[![观景窗旁的望远镜、阅读椅和窗外正在挥爪的北极熊，点击前往观景窗](docs/observatory.jpg)](https://939027901-ship-it.github.io/polar-studio/#studio/window)
+
+在[观景窗](https://939027901-ship-it.github.io/polar-studio/#studio/window)点一下望远镜，再点鱼篓。趁熊把鱼捧给你看时点它一下，它会把鱼抛起来再接住。回到[冰湖](https://939027901-ship-it.github.io/polar-studio/)，按空格让它跳起，看看脚下的冰怎样裂开。
+
+<p align="center">
+  <a href="https://939027901-ship-it.github.io/polar-studio/lab/"><img src="docs/window.gif" width="49%" alt="北极熊抛起鱼，再用两只前掌接住。点击打开三维动作演示。"></a>
+  <a href="https://939027901-ship-it.github.io/polar-studio/"><img src="docs/lake.jpg" width="49%" alt="从冰湖回望工作室，点击进入冰湖首页"></a>
+</p>
 
 想看清动作，可以打开[《北极熊的午餐》](https://939027901-ship-it.github.io/polar-studio/lab/)，把时间拖到 **4.63 秒**，转到侧面。此时鱼还在空中，熊掌已经张开，准备接住它。按逗号和句号键可以前后步进，每次 1/60 秒。
 
-[![进入冰湖，走进雪山前的工作室](docs/lake.jpg)](https://939027901-ship-it.github.io/polar-studio/)
-
-| 去哪里 | 可以试试 |
-| --- | --- |
-| [冰湖](https://939027901-ship-it.github.io/polar-studio/) | 按空格让熊跳起，观察脚下的裂纹、冰块翻转和入水后的倒影。 |
-| [舞台近景](https://939027901-ship-it.github.io/polar-studio/#studio/stage) | 移动指针调度四盏灯，按住聚光，看看侧幕上的光怎样改变山的远近。 |
-| [金标视觉库](https://939027901-ship-it.github.io/polar-studio/#atlas) | 从 335 个视觉要点里查找三分法和黄金分割，在同一张照片上切换网格。 |
-| [舞美作品集](https://939027901-ship-it.github.io/polar-studio/#stage) | 从《农庄馆客人》开始，看同一座玻璃房子如何在正面光与逆光里变换空间。 |
-| [影像典藏](https://939027901-ship-it.github.io/polar-studio/#gallery) | 试着搜索「建筑」或「人像」，点开画面查看光影分析与署名。 |
-
-[![月亮、纱幕、四盏可调度的舞台灯和一条小船](docs/stage.jpg)](https://939027901-ship-it.github.io/polar-studio/#studio/stage)
-
 ## 拆开一个动作
 
-| 细节 | 实现 | 可以验证什么 |
-| --- | --- | --- |
-| 把鱼抛起来 | [动作时间](src/supper.js) · [鱼与手掌](src/creel.js) | 抛接占用额外的两秒。鱼沿抛物线飞行，前掌有独立的回落和缓冲。 |
-| 毛发跟随手臂 | [坐姿模型](src/visitorModel.js) · [毛发](src/pelt.js) | 用三角形和重心坐标记录毛根，动作变化时重新计算贴合点。 |
-| 对上熊的视线 | [互动状态](src/floe.js) · [视窗投影](src/optics.js) | 在广角画面的边缘，点击位置也和渲染出来的鱼篓对齐。 |
-| 一脚踩破冰 | [裂纹和冰片](src/icePieces.js) · [出入水](src/iceLead.js) | 裂纹和有厚度的冰片共用边界，碎片的形状与裂开的地方对应。 |
-| 接住再咀嚼 | [颌部网格](src/expression.js) · [姿态测试](tools/verify-fishing.mjs) | 在关键姿态上检查上下唇、舌头及下颌的相对位置。 |
+- **抛接**　[动作时间轴](src/supper.js)给抛接留出额外的两秒。[鱼和前掌](src/creel.js)各有轨迹，鱼沿抛物线下落，前掌接住后再向下缓冲。
+- **毛发**　在[坐姿模型](src/visitorModel.js)的三角面上，用重心坐标记录[毛根的位置](src/pelt.js)，让毛发跟着前掌一起抬起。
+- **视线**　[互动区域](src/floe.js)和画面共用[视窗投影](src/optics.js)，让鱼篓移到广角画面边缘时仍然点得准。
+- **破冰**　[冰片与裂纹](src/icePieces.js)共用边界，熊[落入水中](src/iceLead.js)时，每块碎冰都能与原来的裂口对应。
+- **咀嚼**　[姿态测试](tools/verify-fishing.mjs)在关键帧检查[上下唇、舌头及下颌](src/expression.js)的相对位置。
 
 ## 在自己电脑上运行
 
@@ -58,7 +71,9 @@ npm start
 
 ## English
 
-I'm Zhao Yue. My background is in stage design and multimodal visual evaluation. This is a small experiment in how a character responds to a visitor.
+I'm Zhao Yue. My background is in stage design and multimodal visual evaluation. [Step into the studio](https://939027901-ship-it.github.io/polar-studio/#studio) and drag to look around, or [browse eight interior views](docs/studio.md) here on GitHub.
+
+The monitor opens my [projects](https://939027901-ship-it.github.io/polar-studio/#work). Across the room, the photographs lead to the [image archive](https://939027901-ship-it.github.io/polar-studio/#gallery). At the [miniature theater](https://939027901-ship-it.github.io/polar-studio/#studio/stage), move the pointer to aim four spotlights and hold to focus the light.
 
 Try the [window encounter](https://939027901-ship-it.github.io/polar-studio/#studio/window). Zoom in with the telescope, tap the basket, then tap the bear while it offers the fish. In the [standalone Three.js demo](https://939027901-ship-it.github.io/polar-studio/lab/), drag to orbit, slow playback to ¼ speed, or step through the catch with the comma and period keys. The controls support English and Chinese.
 
