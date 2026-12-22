@@ -6,7 +6,7 @@
 
 An interactive Arctic portfolio by Zhao Yue. Step onto the lake, light a stage and meet the bear at the window.
 
-[**进入冰湖 · Visit the studio**](https://939027901-ship-it.github.io/polar-studio/)　 /　 [**旋转模型 · Motion demo**](https://939027901-ship-it.github.io/polar-studio/lab/)　 /　 [English](#english)
+[**进入冰湖 · Visit the studio**](https://939027901-ship-it.github.io/polar-studio/)　 /　 [**旋转模型 · Motion demo**](https://939027901-ship-it.github.io/polar-studio/lab/)　 /　 [离线版 · Download](https://github.com/939027901-ship-it/polar-studio/releases/latest)　 /　 [English](#english)
 
 [![一只北极熊捧起鱼，抛向空中再用两只前掌接住。点击前往工作室观景窗。](docs/window.gif)](https://939027901-ship-it.github.io/polar-studio/#studio/window)
 
@@ -42,6 +42,8 @@ An interactive Arctic portfolio by Zhao Yue. Step onto the lake, light a stage a
 
 ## 在自己电脑上运行
 
+想直接体验，可以[下载单文件演示](https://github.com/939027901-ship-it/polar-studio/releases/download/v1.0.0/polar-studio-motion.html)，用浏览器打开。三维模型和动画都在文件里，约 3.5 MB。想以后回来对照源码，可以点右上角的 **Star** 收藏。
+
 默认分支提供独立的北极熊动作演示、核心交互模块与测试。[完整网站](https://939027901-ship-it.github.io/polar-studio/)和大体积媒体保存在 [`gh-pages` 分支](https://github.com/939027901-ship-it/polar-studio/tree/gh-pages)。只下载演示时使用下面的命令。需要 Node.js 22 或更新版本、npm 和支持 WebGL 2 的浏览器。
 
 ```sh
@@ -62,7 +64,7 @@ Try the [window encounter](https://939027901-ship-it.github.io/polar-studio/#stu
 
 The [pose function](src/supper.js) inserts a two-second catch into a longer movement. The fish leaves the paws at 4.17 seconds and reaches its apex at 4.63. The [tests](tools/verify-window.mjs) also cover a late response, returning to the window and reduced motion.
 
-Use the commands above with Node.js 22+ and npm to run the motion demo locally. The [published site](https://github.com/939027901-ship-it/polar-studio/tree/gh-pages) lives on a separate branch so the demo can be cloned without the media archive.
+For offline viewing, [download one self-contained HTML file](https://github.com/939027901-ship-it/polar-studio/releases/download/v1.0.0/polar-studio-motion.html) and open it in a browser with WebGL 2. To change the animation, use the commands above with Node.js 22+ and npm. The [published site](https://github.com/939027901-ship-it/polar-studio/tree/gh-pages) lives on a separate branch so the demo can be cloned without the media archive.
 
 If you’d like to come back to this study, **Star** the repository. If a gesture behaves differently on your device, [tell me what you saw](https://github.com/939027901-ship-it/polar-studio/issues).
 
