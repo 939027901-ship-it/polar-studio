@@ -2,22 +2,42 @@
 
 # Polar Studio
 
-[**走进极地工作室 ↗**](https://939027901-ship-it.github.io/polar-studio/#studio)　[室内图集](docs/studio.md)　[English](#english)
+[**打开个人网站 ↗**](https://939027901-ship-it.github.io/polar-studio/)　[走进工作室](https://939027901-ship-it.github.io/polar-studio/#studio)　[室内图集](docs/studio.md)　[English](#english)
 
 [![工作室全景。左侧是雪山前的弧形工作台，右侧是建筑模型、影像墙与沙发。点击进入工作室。](docs/studio.jpg)](https://939027901-ship-it.github.io/polar-studio/#studio)
 
 </div>
 
-我是赵月。我把舞美设计和多模态视觉评测作品放进了这间临湖工作室。进门后左右拖动，或点「自动环视」，就能从窗边的工作台一路看到月光下的舞台。
+我是赵越。我把舞美设计和多模态视觉评测作品放进了这间临湖工作室。进门后左右拖动，或点「自动环视」，就能从窗边的工作台一路看到月光下的舞台。
 
 <p align="center">
   <a href="https://939027901-ship-it.github.io/polar-studio/#work"><img src="docs/workbench.jpg" width="49%" alt="晨光从雪山照进工作台，点击查看工作项目"></a>
   <a href="https://939027901-ship-it.github.io/polar-studio/#gallery"><img src="docs/gallery.jpg" width="49%" alt="沙发背后的八幅极地影像与灯下的样片，点击进入影像典藏"></a>
 </p>
 
-**窗边的工作台**　点显示器看[工作项目](https://939027901-ship-it.github.io/polar-studio/#work)，点平板看[自动化工具](https://939027901-ship-it.github.io/polar-studio/#automation)。书架前的白色模型里藏着[我的简历](https://939027901-ship-it.github.io/polar-studio/#about)。
+**窗边的工作台**　点显示器看[工作项目](https://939027901-ship-it.github.io/polar-studio/#work)，点平板看[四款交互工具](https://939027901-ship-it.github.io/polar-studio/#vibe)。书架前的白色模型里藏着[我的简历](https://939027901-ship-it.github.io/polar-studio/#about)。
 
 **沙发后的影像墙**　在[影像典藏](https://939027901-ship-it.github.io/polar-studio/#gallery)选一张照片看光影分析。墙下的[金标视觉库](https://939027901-ship-it.github.io/polar-studio/#atlas)收录了 335 个视觉要点，可以在同一张照片上切换三分法和黄金分割网格。
+
+## 五部短片 · 1 分 40 秒
+
+<p align="center">
+  <a href="https://939027901-ship-it.github.io/polar-studio/#aigc/film/1"><img width="19%" src="docs/paper-still.webp" alt="播放《纸上游》"></a>
+  <a href="https://939027901-ship-it.github.io/polar-studio/#aigc/film/2"><img width="19%" src="docs/gravity-still.webp" alt="播放《光的重量》"></a>
+  <a href="https://939027901-ship-it.github.io/polar-studio/#aigc/film/3"><img width="19%" src="docs/visitor-still.webp" alt="播放《雪线来客》"></a>
+  <a href="https://939027901-ship-it.github.io/polar-studio/#aigc/film/4"><img width="19%" src="docs/rain-still.webp" alt="播放《逆雨》"></a>
+  <a href="https://939027901-ship-it.github.io/polar-studio/#aigc/film/5"><img width="19%" src="docs/blink-still.webp" alt="播放《一眨眼》"></a>
+</p>
+
+[《纸上游》](https://939027901-ship-it.github.io/polar-studio/#aigc/film/1)　[《光的重量》](https://939027901-ship-it.github.io/polar-studio/#aigc/film/2)　[《雪线来客》](https://939027901-ship-it.github.io/polar-studio/#aigc/film/3)　[《逆雨》](https://939027901-ship-it.github.io/polar-studio/#aigc/film/4)　[《一眨眼》](https://939027901-ship-it.github.io/polar-studio/#aigc/film/5)
+
+[五部连映 ↗](https://939027901-ship-it.github.io/polar-studio/#aigc/all)　也可以从一张[原画](https://939027901-ship-it.github.io/polar-studio/#aigc/1)开始，逐帧看纸鱼的影子怎样游出画面。
+
+## 从评测到交付
+
+[五模型图生视频评测](https://939027901-ship-it.github.io/polar-studio/#reports/i2v)收录报告、图表与评测规则。在[十款视频模型横评](https://939027901-ship-it.github.io/polar-studio/#reports/compare/summary)里，点开每个模型的长处和短板，就能对照样片看结论。
+
+[双轨视频盲审](https://939027901-ship-it.github.io/polar-studio/#vibe/film)　·　[产能与排期推演](https://939027901-ship-it.github.io/polar-studio/#vibe/plan)　·　[影像增强质检台](https://939027901-ship-it.github.io/polar-studio/#vibe/prism)　·　[交付调度中心](https://939027901-ship-it.github.io/polar-studio/#vibe/ops)
 
 ## 一张绘图桌，一座剧场
 
@@ -57,7 +77,7 @@
 
 想直接体验，可以[下载单文件演示](https://github.com/939027901-ship-it/polar-studio/releases/download/v1.0.0/polar-studio-motion.html)，用浏览器打开。三维模型和动画都在文件里，约 3.5 MB。想以后回来对照源码，可以点右上角的 **Star** 收藏。
 
-默认分支提供独立的北极熊动作演示、核心交互模块与测试。[完整网站](https://939027901-ship-it.github.io/polar-studio/)和大体积媒体保存在 [`gh-pages` 分支](https://github.com/939027901-ship-it/polar-studio/tree/gh-pages)。只下载演示时使用下面的命令。需要 Node.js 22 或更新版本、npm 和支持 WebGL 2 的浏览器。
+默认分支提供独立的北极熊动作演示、核心交互模块与测试。[完整网站](https://939027901-ship-it.github.io/polar-studio/)从 [`gh-pages` 分支](https://github.com/939027901-ship-it/polar-studio/tree/gh-pages) 发布。部分影像典藏及舞美原图直接读取[仓库保留的原始文件](https://github.com/939027901-ship-it/polar-studio/tree/8c070a6ddce24998599e34e2dd05666016550229/assets)。只下载演示时使用下面的命令。需要 Node.js 22 或更新版本、npm 和支持 WebGL 2 的浏览器。
 
 ```sh
 git clone --single-branch --depth 1 https://github.com/939027901-ship-it/polar-studio.git
@@ -72,6 +92,8 @@ npm start
 ## English
 
 I'm Zhao Yue. My background is in stage design and multimodal visual evaluation. [Step into the studio](https://939027901-ship-it.github.io/polar-studio/#studio) and drag to look around, or [browse eight interior views](docs/studio.md) here on GitHub.
+
+[Watch five short films](https://939027901-ship-it.github.io/polar-studio/#aigc) or explore the [video model comparisons](https://939027901-ship-it.github.io/polar-studio/#reports) and [interactive tools](https://939027901-ship-it.github.io/polar-studio/#vibe).
 
 The monitor opens my [projects](https://939027901-ship-it.github.io/polar-studio/#work). Across the room, the photographs lead to the [image archive](https://939027901-ship-it.github.io/polar-studio/#gallery). At the [miniature theater](https://939027901-ship-it.github.io/polar-studio/#studio/stage), move the pointer to aim four spotlights and hold to focus the light.
 

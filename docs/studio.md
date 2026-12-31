@@ -16,7 +16,7 @@
 
 [![冰川影像铺满显示器，桌沿的弧线与落地窗相接。](workbench.jpg)](https://939027901-ship-it.github.io/polar-studio/#work)
 
-桌面顺着玻璃窗弯过去。左边的灯照着书页，右边的天光落在椅背上。打开[显示器](https://939027901-ship-it.github.io/polar-studio/#work)看工作项目，或从[平板](https://939027901-ship-it.github.io/polar-studio/#automation)看自动化工具。
+桌面顺着玻璃窗弯过去。左边的灯照着书页，右边的天光落在椅背上。打开[显示器](https://939027901-ship-it.github.io/polar-studio/#work)看工作项目，或从[平板](https://939027901-ship-it.github.io/polar-studio/#vibe)看四款交互工具。
 
 ## 03　沙发后的影像墙
 
