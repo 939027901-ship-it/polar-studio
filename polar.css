@@ -846,50 +846,70 @@ body.inside:has(#page[data-section=stage]) .mast{--muted:#c1cfd8;--ink:white}
   .triptych+footer{margin-top:3.35vh}
 }
 
-/* Hand-drawn contours in #script-ink. Keep the condensed byline inside the long vertical. */
-@font-face{font-family:TitleCondensed;src:url(assets/vendor/anton.woff2) format('woff2');font-display:swap}
-#shore .hero-text{--measure:clamp(254px,min(23.4vw,41.7vh),690px);left:calc(20.6% - var(--measure) / 2);top:41%;width:var(--measure);color:#0d304e;line-height:1;container-type:inline-size}
-.title-plate{position:relative;width:100%;padding-top:7.2%;margin-bottom:8.3%}
-#shore .hero-text h1{display:block;position:relative;width:87%;padding:0;font:inherit;margin:auto;animation:none}
-.signature{display:block;width:100%;height:auto;stroke:none;overflow:visible;pointer-events:bounding-box}
-.ice-image{opacity:.11}
-.roman{position:absolute;bottom:6.4%;left:47.8%;translate:-50% 0;white-space:nowrap;pointer-events:none;font:400 9.7cqw/1 TitleCondensed,Impact,sans-serif;letter-spacing:.052em;text-transform:uppercase;color:#345f84;--lit-x:34%;
-  background:linear-gradient(113deg,transparent calc(var(--lit-x) - 25%),#37b5f2ab calc(var(--lit-x) - 9%),#77deff calc(var(--lit-x) - 3%),#f2ffff var(--lit-x),#53c4fb calc(var(--lit-x) + 4%),#2389c98c calc(var(--lit-x) + 9%),transparent calc(var(--lit-x) + 21%)),linear-gradient(161deg,#5a9fc7,#396b94 31%,#2c547a 56%,#498eb9 78%,#345f87);
-  background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-text-stroke:.016em #356f9996}
-.roman:after{content:attr(data-reflection);position:absolute;inset:-.4em 0;padding:.4em 0;-webkit-text-fill-color:white;-webkit-text-stroke:0;
-  text-shadow:0 0 .06em white,0 0 .16em #4edbff,0 0 .31em #0077ce;
-  mask-image:linear-gradient(113deg,transparent calc(var(--lit-x) - 9%),#0003 calc(var(--lit-x) - 4%),black var(--lit-x),#0004 calc(var(--lit-x) + 3%),transparent calc(var(--lit-x) + 9%))}
-#shore .byline{display:inline-flex;align-items:center;width:76%;gap:.56em;position:absolute;padding:.58em 0;bottom:-.58em;line-height:1.35;font:460 clamp(14px,4.78cqw,28px)/1.4 var(--font);letter-spacing:.16em;white-space:nowrap;color:#2e5779;--lit-x:26%;
-  background-image:linear-gradient(112deg,#30597b calc(var(--lit-x) - 27%),#397fa7 calc(var(--lit-x) - 8%),#4499c1 var(--lit-x),#367aa2 calc(var(--lit-x) + 6%),#294f73 calc(var(--lit-x) + 22%));background-clip:text;-webkit-background-clip:text}
-#shore .byline :is(span,em){-webkit-text-fill-color:transparent}
-@media (max-aspect-ratio:1/1){
-  #shore .hero-text:before{content:"";position:absolute;z-index:-1;inset:-30% -39% -48%;background:radial-gradient(ellipse closest-side,#effaffc4,#e4f4ff99 43%,#deefff00);pointer-events:none}
+/* Zhao Yue — the inclined stroke is part of the drawing, not a skewed font. */
+#shore .hero-text{
+  --ink-deep:#598eb7;--ink-body:#6aa7d0;--ink-lit:#78c4e5;--ice-light:#94e2ff;--caption:#41698a;
+  line-height:1;container-type:inline-size;grid-template-columns:minmax(0,1fr);
+  /* Centre by layout so fractional translations don't soften hairlines. */
+  --name-x:21.5%;--name-y:40.4%;inset:0 calc(100% - 2 * var(--name-x)) calc(100% - 2 * var(--name-y)) 0;
+  width:min(34vw,61svh);height:max-content;margin:auto;transform:none;color:var(--caption)
 }
-@media (forced-colors:active){
-  #shore :is(.roman,.byline span,.byline em){-webkit-text-fill-color:CanvasText;-webkit-text-stroke:0}
-  .roman:after,.ice-image,.ink-lights,.signature use[fill="url(#sky-lip)"]{display:none}
-  .signature use[fill="url(#lake-ink)"]{fill:CanvasText;stroke:none}
+.rose-hour #shore .hero-text{
+  --ink-deep:#625779;--ink-body:#886e8b;--ink-lit:#ae818e;--ice-light:#ffe5c4;--caption:#534560
 }
-#shore .byline em{font:435 1.015em/1 Inter,sans-serif;letter-spacing:.06em;margin-right:.08em}
-#shore .byline i{position:relative;flex:1;height:1px;margin:0 .23em 0 .4em;background:linear-gradient(90deg,#2c6d9b47,#17375aac);transition:scale .4s}
-#shore .byline i:after{content:"";position:absolute;top:-1.5px;left:50%;width:4px;height:4px;border-radius:50%;background:#fff;box-shadow:0 0 2px 1px #147cb7,0 0 7px 2px #60c5ff}
-#shore .byline svg{width:.78em;stroke-width:1.65;transition:transform .45s}
-#shore .byline:is(:hover,:focus-visible){color:#155d85}
-#shore .byline:is(:hover,:focus-visible) svg{transform:translate(.26em,-.18em)}
-#shore .byline:after{content:"";position:absolute;bottom:.15em;height:1px;left:0;right:.2em;background:radial-gradient(ellipse 45px 3px at var(--light,47%) center,#fff,#7abfea 33%,#285c8369 100%);transform:scaleX(0);transition:transform .5s cubic-bezier(.2,.64,.15,1);transform-origin:left}
+.blue-hour #shore .hero-text{
+  --ink-deep:#b3d6f1;--ink-body:#ebf7ff;--ink-lit:#8ee2ff;--ice-light:#a5faff;--caption:#edf9ff
+}
+#shore .hero-text h1{position:relative;width:100%;padding:0;margin:0;font:inherit;animation:none}
+.signature{display:block;width:100%;height:auto;overflow:visible;stroke:none;pointer-events:bounding-box}
+#shore .byline{
+  display:inline-flex;justify-content:center;align-items:center;position:relative;white-space:nowrap;gap:.64em;
+  margin:3.35cqw 0 0;padding:.45em 0;color:inherit;font:465 clamp(12px,3.48cqw,32px)/1.48 var(--font);
+  letter-spacing:.08em;--light:50%
+}
+#shore .byline em{font:380 .95em Inter,sans-serif;letter-spacing:0;opacity:.62}
+#shore .byline svg{width:.87em;stroke-width:1.55;margin-left:.22em;transition:transform .45s}
+#shore .byline:before{content:"";position:absolute;inset:-.45em -.36em}
+#shore .byline:is(:hover,:focus-visible) svg{transform:translate(.24em,-.2em)}
+#shore .byline:after{content:"";position:absolute;bottom:.07em;height:1px;left:0;right:.2em;
+  background:radial-gradient(ellipse 60px 3px at var(--light) center,white,var(--ice-light) 30%,currentColor);
+  opacity:.67;transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.64,.15,1)
+}
 #shore .byline:is(:hover,:focus-visible):after{transform:scaleX(1)}
-@media(prefers-reduced-motion:no-preference){
-  body:not(.intro) #pen-run path{stroke-dasharray:1 1;animation:handwrite var(--span) var(--at) cubic-bezier(.28,.18,.34,.99) backwards}
-  body:not(.intro) .ink-settle{animation:finish-ink .1s 1.22s linear backwards}
-  body:not(.intro) .ink-lights{animation:finish-ink .45s 1.16s ease-out backwards}
-  body:not(.intro,.inside,.room,.playing-ice) .byline i:after{animation:tide 8s ease-in-out infinite alternate}
-  body:not(.intro) .roman{animation:colophon .8s .64s cubic-bezier(.27,.7,.31,1) backwards}
-  body:not(.intro) #shore .byline{animation:colophon .84s .92s cubic-bezier(.25,.55,.3,1) backwards}
+@media (max-aspect-ratio:11/10) {
+  #shore .hero-text{--name-x:22%;--name-y:38%;width:38vw}
+  #shore .hero-text:before{content:"";position:absolute;z-index:-1;inset:-39% -29%;background:radial-gradient(ellipse closest-side,#eef8ffb3,#e4f4ff75 55%,transparent);pointer-events:none}
+  .blue-hour #shore .hero-text:before,.rose-hour #shore .hero-text:before{opacity:0}
 }
-@keyframes handwrite{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-@keyframes finish-ink{from{opacity:0}to{opacity:1}}
-@keyframes colophon{from{opacity:0;transform:translateY(.53em)}to{opacity:1;transform:none}}
-@keyframes tide{from{left:4%}to{left:88%}}
+@media (max-aspect-ratio:4/5),(max-width:680px) and (orientation:portrait){
+  #shore .hero-text{--name-x:clamp(26%,17.5svh,34.4%);--name-y:23.6%;width:min(62vw,31svh)}
+  #shore .hero-text:before{background:radial-gradient(ellipse closest-side,#eef8ffcc,#e4f4ff91 60%,transparent)}
+  .rose-hour #shore .hero-text:before{opacity:1;background:radial-gradient(ellipse closest-side,#ffdbcbce,#ffdac173 59%,transparent)}
+  #shore .byline{font-size:clamp(10px,min(2.88vw,4.55cqw),16px);letter-spacing:.025em;gap:.47em;margin-top:2.4cqw}
+  body:not(.blue-hour,.rose-hour) #shore .byline{text-shadow:0 0 4px #fff,0 0 8px #e3f5ff}
+  .rose-hour #shore .byline{text-shadow:0 0 6px #ffe6db}
+  .blue-hour #shore .byline{text-shadow:0 1px 5px #061c33}
+}
+@media (max-height:650px) and (orientation:portrait){
+  #shore .hero-text{--name-y:24%;--name-x:33%}
+}
+@media (orientation:landscape) and (max-height:500px) {
+  #shore .hero-text{--name-y:42%;width:min(36vw,61svh)}
+  #shore .byline{font-size:clamp(9px,2.5svh,12px);letter-spacing:.02em;gap:.38em}
+}
+@media(prefers-reduced-motion:no-preference){
+  #shore .hero-text,#shore .hero-text:before,#lake-ink stop{transition:color .7s,stop-color .7s}
+  body:not(.intro) .pen-trace path{stroke-dasharray:1 2;animation:handwrite var(--span) var(--at) cubic-bezier(.26,.08,.47,1) backwards}
+  body:not(.intro) #lake-name path{animation:stencil 2.02s step-end}
+  body:not(.intro) #shore .byline{animation:colophon .69s 1.29s cubic-bezier(.22,.64,.2,1) backwards}
+}
+@keyframes stencil{from,to{mask:var(--window)}}
+@keyframes handwrite{from{stroke-dashoffset:1.04}to{stroke-dashoffset:0}}
+@keyframes colophon{from{opacity:0;transform:translateY(.5em)}to{opacity:1;transform:none}}
+@media (forced-colors:active) {
+  #lake-name path{fill:CanvasText}
+  .ink-lights{display:none}
+}
 #shore #glint{opacity:.6}
 #links{gap:clamp(22px,2.48vw,60px)}
 #links a{font-weight:470;letter-spacing:.065em}
@@ -955,20 +975,8 @@ body:not(.inside,.entering,.room) #loft.prime{opacity:.005!important}
   .inside #links{gap:clamp(19px,2.3vw,52px)}
 }
 @media(max-width:1170px){#shore .lake-note{display:none} #links{gap:1.25em} .mast .brand b{font-size:17px}}
-@media(max-width:900px){#shore .hero-text{left:3%;top:41%;width:33vw}.inside #links,#links{gap:.35em}#shore .hero-text .byline{font-size:13px;gap:.42em}}
-@media(max-width:680px){#shore .hero-text{top:27.5%;width:min(62vw,34svh,310px);left:7vw}.lake-tools .play-curl{font-size:12px}}
-@media(max-width:680px) and (orientation:landscape){
-  #shore .hero-text{width:min(34vw,50svh);top:42%;left:4.5vw}
-  #shore .hero-text .byline{font-size:clamp(10px,2vw,13px)}
-}
-@media(max-width:680px) and (orientation:portrait) and (max-height:640px){
-  #shore .hero-text{width:min(60vw,31svh);top:26.5%}
-  #shore .hero-text .byline{font-size:clamp(10px,2.2svh,13px);width:88%}
-}
-@media(max-height:440px) and (orientation:landscape){
-  #shore .hero-text{width:min(32vw,46svh);top:44%;left:6%}
-  #shore .hero-text .byline{font-size:clamp(10px,3svh,13px);width:88%}
-}
+@media(max-width:900px){.inside #links,#links{gap:.35em}}
+@media(max-width:680px){.lake-tools .play-curl{font-size:12px}}
 @media(prefers-reduced-motion:reduce){#panorama .room-sun{display:none}#links a:before{display:none}}
 
 
@@ -1144,24 +1152,11 @@ body:is(.inside,.playing-ice,.no-bear) #sun-dial,body:not(.light-ready) #sun-dia
 }
 body:not(.inside,.room):is(.blue-hour,.rose-hour) .mast{color:#edf7ff;text-shadow:0 1px 5px #081d37a6}
 body:not(.inside):is(.blue-hour,.rose-hour) .brand img{filter:brightness(0) invert(1)}
-/* Lift the daytime ink separately from the glints and the smaller caption. */
-@media (forced-colors:none){
-  body:not(.blue-hour,.rose-hour) #shore :is(.signature use[fill="url(#lake-ink)"],.roman){filter:contrast(.70) brightness(1.28)}
-  body:not(.blue-hour,.rose-hour) #shore .byline{filter:contrast(.80) brightness(1.19)}
-}
-.blue-hour #shore .signature use[fill="url(#lake-ink)"]{filter:brightness(1.54) saturate(.83);stroke:#a4ddff}
-.blue-hour #lake-ink stop:nth-child(odd){stop-color:#8ac6ed}
-.blue-hour #lake-ink stop:nth-child(even){stop-color:#6095be}
-.blue-hour #shore .roman{filter:brightness(2.35) saturate(.72)}
-.blue-hour #shore .byline{filter:brightness(2.65) saturate(.67)}
-.blue-hour #shore .hero-text:before{opacity:0}
-.rose-hour #shore .signature use[fill="url(#lake-ink)"]{filter:saturate(.73) hue-rotate(12deg)}
-#shore .signature use[fill="url(#lake-ink)"],#lake-ink stop,#shore .roman,#shore .byline,#shore .hero-text:before{transition:filter .65s,stop-color .65s,stroke .65s,opacity .65s}
 @media(max-width:1170px){#sun-dial span{display:none}}
 @media(min-width:901px) and (max-width:1060px){.light-ready:not(.inside) .tools{gap:7px}.light-ready:not(.inside) #links{gap:.82em;font-size:13px}}
 @media(max-width:900px){.blue-hour .mast nav{text-shadow:none}}
 @media(max-width:440px){#sun-dial{width:31px}.tools{gap:8px}}
-@media(prefers-reduced-motion:reduce){#sun-dial svg,#shore .signature use[fill="url(#lake-ink)"],#lake-ink stop,#shore .roman,#shore .byline{transition:none}}
+@media(prefers-reduced-motion:reduce){#sun-dial svg{transition:none}}
 /* The weather control stays with the existing daylight dial. */
 #sun-panel .snowtrack{display:flex;align-items:center;color:#f2f9ff;gap:7px;padding:5px 0 1px;border-top:1px solid #c2e3ff33;font-size:13px;letter-spacing:.09em}
 .snowtrack svg{width:17px;stroke-width:1.5}
