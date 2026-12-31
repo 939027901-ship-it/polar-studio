@@ -48,7 +48,7 @@
 
 [拉近舞台](https://939027901-ship-it.github.io/polar-studio/#studio/stage)，移动指针调度四盏灯，按住聚光。试着把光从侧幕移向远山，看看哪一层山先亮起来。
 
-[![舞台近景。月轮与绢幕悬在层山之间，渔灯在水面投下一道金色倒影。](docs/stage.jpg)](https://939027901-ship-it.github.io/polar-studio/#studio/stage)
+[![舞台近景。月轮与绢幕悬在层山之间，渔灯在水面投下一道金色倒影。](docs/stage-v155.jpg)](https://939027901-ship-it.github.io/polar-studio/#studio/stage)
 
 在[舞美作品集](https://939027901-ship-it.github.io/polar-studio/#stage)里，从《农庄馆客人》开始，看同一座玻璃房子如何在正面光与逆光里变换空间。
 
@@ -60,7 +60,7 @@
 
 <p align="center">
   <a href="https://939027901-ship-it.github.io/polar-studio/lab/"><img src="docs/window.gif" width="49%" alt="北极熊抛起鱼，再用两只前掌接住。点击打开三维动作演示。"></a>
-  <a href="https://939027901-ship-it.github.io/polar-studio/"><img src="docs/lake.jpg" width="49%" alt="从冰湖回望工作室，点击进入冰湖首页"></a>
+  <a href="https://939027901-ship-it.github.io/polar-studio/"><img src="docs/lake-v155.jpg" width="49%" alt="从冰湖回望工作室，点击进入冰湖首页"></a>
 </p>
 
 想看清动作，可以打开[《北极熊的午餐》](https://939027901-ship-it.github.io/polar-studio/lab/)，把时间拖到 **4.63 秒**，转到侧面。此时鱼还在空中，熊掌已经张开，准备接住它。按逗号和句号键可以前后步进，每次 1/60 秒。
