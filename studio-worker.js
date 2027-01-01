@@ -1,7 +1,7 @@
 // Installed only by the public build. Never intercept other GitHub sites,
 // downloads, video ranges, external URLs, form submissions or API calls.
 const scope=self.registration.scope
-const edition='160',prefix='polar:'+new URL(scope).pathname+':'
+const edition='161',prefix='polar:'+new URL(scope).pathname+':'
 const htmlName=prefix+'edition-'+edition,assetName=prefix+'assets-159'
 const home=new URL('./',scope).href,stamp=new URL('./.saved-at',scope).href
 const allowed=/^(?:assets\/(?:[\w.-]+\/)*[\w.-]+\.(?:webp|avif|png|jpe?g|svg|woff2|js|css|json)|assets\/vibe\/app\.html|lab\/bear\.glb)$/
@@ -11,7 +11,9 @@ const version=url=>Number(new URL(url).searchParams.get('v'))||0
 const good=r=>r&&r.status===200&&!r.redirected&&r.type!=='opaque'&&!/\bno-store\b/i.test(r.headers.get('cache-control')||'')
 const validAsset=(url,r)=>good(r)&&(url.includes('app.html?')||!/^text\/html/i.test(r.headers.get('content-type')||''))
 const quiet=p=>p.catch(()=>{})
-self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()))
+// Leave a running worker in place until the previous tabs finish. The
+// document hands off its complete shell independently, so a tab streaming
+// large assets cannot hold the next navigation in an activation queue.
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
   await self.clients.claim()
   await quiet(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(prefix)&&k!==htmlName&&k!==assetName).map(k=>caches.delete(k)))))
@@ -95,7 +97,7 @@ self.addEventListener('fetch',event=>{
 // the browser's HTTP responses without re-downloading a queue of pictures.
 self.addEventListener('message',event=>{
   const {kind,url,used=[]}=event.data||{}
-  if(kind!=='save-160'||!event.source?.url.startsWith(scope)||!appUrl(url)||version(url)>Number(edition))return
+  if(kind!=='save-161'||!event.source?.url.startsWith(scope)||!appUrl(url)||version(url)>Number(edition))return
   event.waitUntil(quiet((async()=>{
     const c=await caches.open(htmlName)
     if(!await c.match(home)){
