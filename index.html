@@ -18,23 +18,42 @@
 <meta name="twitter:title" content="Polar Studio · 赵越的极地工作室">
 <meta name="twitter:description" content="赵越的极地工作室。观看五部 AIGC 短片，查阅五模型评测和十款视频模型横评，体验四款交互工具、金标视觉库、摄影与舞美作品。">
 <meta name="twitter:image" content="https://939027901-ship-it.github.io/polar-studio/cover.jpg?v=155">
-<link rel="preload" as="image" href="assets/polar/city.webp" fetchpriority="high">
+<link rel="preload" as="script" href="assets/portfolio.js?v=156" fetchpriority="high">
+<script data-coast="assets/coast.js?v=155">
+  // Give the first screen the connection before requesting any hidden scenes.
+  (function(){
+    const route=location.hash.split('/')[0]
+    const preload=(href,as='image')=>{
+      const link=document.createElement('link')
+      link.rel='preload';link.as=as;link.href=href;link.fetchPriority='high'
+      document.head.append(link)
+    }
+    if(!route||['#home','#studio','#curl','#room','#city','#door','#roam','#race','#atelier','#listening'].includes(route)){
+      if(route==='#studio')preload('assets/polar/studio.webp')
+      preload('assets/polar/city.webp')
+      preload(document.currentScript.dataset.coast,'script')
+    }else if(/^#stage(?:\/nong-zhuang)?$/.test(location.hash)){
+      preload('assets/stage/250-sm.webp')
+      preload('assets/stage/250.webp')
+    }else if(location.hash==='#gallery')preload('assets/photography/ice-arch.webp')
+  })()
+</script>
 <link rel="icon" type="image/svg+xml" href="assets/polar/peak.svg">
 <link rel="stylesheet" href="polar.css?v=155">
 <link rel="stylesheet" href="assets/polar/exhibitions.css?v=155" media="screen">
-<link rel="stylesheet" href="assets/polar/stage.css?v=155" media="screen">
-<link rel="stylesheet" href="assets/polar/folio.css?v=155" media="screen">
+<link rel="stylesheet" href="assets/polar/stage.css?v=156" media="screen">
+<link rel="stylesheet" href="assets/polar/folio.css?v=156" media="screen">
 <link rel="stylesheet" href="assets/polar/resume.css?v=155">
 <link rel="stylesheet" href="assets/reports/exhibit.css?v=155" media="screen">
 <link rel="stylesheet" href="assets/reels/journal.css?v=155" media="screen">
 <link rel="stylesheet" href="assets/vibe/folio.css?v=155" media="screen">
 <link rel="stylesheet" href="assets/folio155/exhibit.css?v=155" media="screen">
 <style media="print">.silk,.cv-screen{display:none!important}body.inside #page[data-section=about]{min-height:0}</style>
-<script defer src="assets/portfolio.js?v=155"></script>
-<script defer src="assets/coast.js?v=155"></script>
+<script defer src="assets/portfolio.js?v=156" fetchpriority="high"></script>
 <script>if(/^https?:$/.test(location.protocol)&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const sheet=document.createElement('style');sheet.textContent='@view-transition{navigation:auto}';document.head.appendChild(sheet)}</script>
 </head>
 <body>
+<script>if(/^#(stage|theatre|gallery|atlas|work|vibe|automation|reports|about|contact|aigc)(\/|$)/.test(location.hash))document.body.classList.add('inside')</script>
 <script>if(!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.body.classList.add('intro');window.introTimer=setTimeout(()=>document.body.classList.remove('intro','revealing'),4900)}</script>
 <header class="mast">
   <a class="brand" href="#home" aria-label="赵越，回到冰湖"><img src="assets/polar/peak.svg" alt="" width="48" height="32"><b>赵越</b></a>
@@ -92,7 +111,7 @@
   <div class="landing" aria-hidden="true"></div><div class="landing" aria-hidden="true"></div>
   <div class="stage-frame">
   <section id="shore" aria-label="冰湖">
-    <picture class="vista"><img class="land" src="assets/polar/city.webp" width="1672" height="941" alt="冰川和湖对岸的白色环形研究站" fetchpriority="high"></picture>
+    <picture class="vista"><img class="land" data-scene="assets/polar/city.webp" width="1672" height="941" alt="冰川和湖对岸的白色环形研究站" fetchpriority="high"></picture>
     <canvas id="glacier" aria-hidden="true"></canvas>
     <div class="imprint" aria-hidden="true"><i></i><i></i><i></i></div>
     <div id="glint" aria-hidden="true"></div>
@@ -211,12 +230,12 @@
   </section>
   <section id="loft" aria-label="工作室">
     <div id="panorama" role="group" tabindex="-1" aria-label="拖动环视或用左右方向键转身，点击望远镜拉近窗景，双击空白处回正">
-      <img id="studio-south" src="assets/polar/studio-south.webp" alt="背向工作台的玻璃门通向湖面" width="1672" height="941" draggable="false">
-      <img id="studio-southwest" src="assets/polar/studio-southwest.webp" alt="木质档案柜上陈列着石材、金属与玻璃样板" width="1672" height="941" draggable="false">
-      <img id="studio-southeast" src="assets/polar/studio-southeast.webp" alt="弧形楼梯通向夹层" width="1672" height="941" draggable="false">
-      <img id="studio-west" src="assets/polar/studio-west.webp" alt="左侧湖景阅读区和天文望远镜" width="1672" height="941" draggable="false">
-      <img id="studio-east" src="assets/polar/studio-east.webp" alt="工作室右侧的舞台上，月轮与绢幕悬在层山和小舟上方" width="1672" height="941" draggable="false">
-      <img id="room-photo" src="assets/polar/studio.webp" alt="正面是冰湖工作台、建筑模型和影像墙" width="1672" height="941" draggable="false" fetchpriority="high">
+      <img id="studio-south" data-scene="assets/polar/studio-south.webp" alt="背向工作台的玻璃门通向湖面" width="1672" height="941" draggable="false">
+      <img id="studio-southwest" data-scene="assets/polar/studio-southwest.webp" alt="木质档案柜上陈列着石材、金属与玻璃样板" width="1672" height="941" draggable="false">
+      <img id="studio-southeast" data-scene="assets/polar/studio-southeast.webp" alt="弧形楼梯通向夹层" width="1672" height="941" draggable="false">
+      <img id="studio-west" data-scene="assets/polar/studio-west.webp" alt="左侧湖景阅读区和天文望远镜" width="1672" height="941" draggable="false">
+      <img id="studio-east" data-scene="assets/polar/studio-east.webp" alt="工作室右侧的舞台上，月轮与绢幕悬在层山和小舟上方" width="1672" height="941" draggable="false">
+      <img id="room-photo" data-scene="assets/polar/studio.webp" alt="正面是冰湖工作台、建筑模型和影像墙" width="1672" height="941" draggable="false" fetchpriority="high">
       <canvas id="room-light" aria-hidden="true"></canvas>
       <button type="button" id="floe-bear" aria-label="和窗外的北极熊打招呼" hidden></button>
       <button type="button" id="floe-basket" aria-label="让北极熊从鱼篓里拿鱼，捧起时再按一次看颠鱼" hidden></button>

@@ -54,10 +54,10 @@ body.inside #page[data-section=stage] .pagehead{display:flex;justify-content:spa
 .stage-credits :is(th,td){text-align:left;font-weight:400;border-top:1px solid var(--rule);padding:1.1em .5em 1.1em 0}
 .stage-credits thead th,.stage-credits td{color:var(--dim);font-size:.92em}
 .stage-credits tbody tr:is(:hover,.linked){background:#accde309;color:var(--light)}
-#viewer:has(.stage-zoom){padding-inline:3vw}
+#viewer:has(.stage-zoom){padding-inline:3vw;padding-bottom:min(4vh,12px)}
 #viewer .stage-zoom{margin:0 auto;width:100%;touch-action:pan-y pinch-zoom}
-#viewer .stage-print{display:grid;place-items:center;height:76svh;container-type:size}
-#viewer .stage-zoom img{display:block;width:100%;height:100%;object-fit:contain}
+#viewer .stage-print{display:grid;grid-template:minmax(0,1fr) / minmax(0,1fr);place-items:center;height:76svh;container-type:size}
+#viewer .stage-zoom img{display:block;min-width:0;min-height:0;width:100%;height:100%;object-fit:contain}
 /* The clipping box must follow the 2667 × 1500 print, not its letterbox. */
 #page .stage-image#open-set:has(.trim-print){container-type:size}
 #page .stage-image#open-set img.trim-print,#viewer .stage-print img.trim-print{
