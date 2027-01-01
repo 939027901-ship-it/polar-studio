@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-release="159">
+<html lang="zh-CN" data-release="160">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Polar Studio · 赵越的极地工作室">
 <meta name="twitter:description" content="赵越的极地工作室。观看五部 AIGC 短片，查阅五模型评测和十款视频模型横评，体验四款交互工具、金标视觉库、摄影与舞美作品。">
 <meta name="twitter:image" content="https://939027901-ship-it.github.io/polar-studio/cover.jpg?v=155">
-<script data-coast="assets/coast.js?v=159">
+<script data-coast="assets/coast.js?v=160">
   // Give the first screen the connection before requesting any hidden scenes.
   (function(){
     const route=location.hash.split('/')[0]
@@ -69,7 +69,7 @@
 </head>
 <body>
 <script>if(/^#(stage|theatre|gallery|atlas|work|vibe|automation|reports|about|contact|aigc)(\/|$)/.test(location.hash))document.body.classList.add('inside')</script>
-<script>if(!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.body.classList.add('intro');window.introTimer=setTimeout(()=>document.body.classList.remove('intro','revealing'),650)}</script>
+<script>if(!location.hash&&!performance.getEntriesByType('navigation')[0]?.workerStart&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.body.classList.add('intro');window.introTimer=setTimeout(()=>document.body.classList.remove('intro','revealing'),650)}</script>
 <header class="mast">
   <a class="brand" href="#home" aria-label="赵越，回到冰湖"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NiA0MiI+PHBhdGggZmlsbD0iIzBkMjQzOSIgZD0iTTAgNDAgMjIgOGw3IDExTDE1IDQwem0xOCAwTDQ0IDJsNiAxMC0xOSAyOHptMTcgMCAxNy0yNSAxNCAyNUg1NGwtNC03LTUgN1oiLz48cGF0aCBmaWxsPSIjMzk4NmMwIiBkPSJNMjIgOGw5IDctMiA0ek00NCAybDEzIDEwaC03ek01MiAxNWwxNCAyNS00LTE3WiIvPjwvc3ZnPg0K" alt="" width="48" height="32"><b>赵越</b></a>
   <nav id="links" aria-label="主导航">
@@ -1162,14 +1162,19 @@ POV 主观镜头/POV Point of View 人物视角|交代谁在看，再核对视�
   const scope=new URL('./',url).href
   const used=()=>performance.getEntriesByType('resource').filter(e=>e.name.startsWith(scope)&&e.responseEnd).map(e=>e.name)
   const schedule=()=>{
-    navigator.serviceWorker.register('./studio-worker.js?v=159',{scope:'./',updateViaCache:'none'}).then(()=>navigator.serviceWorker.ready).then(reg=>{
+    navigator.serviceWorker.register('./studio-worker.js?v=160',{scope:'./',updateViaCache:'none'}).then(()=>navigator.serviceWorker.ready).then(reg=>{
       if(reg.scope!==scope)return
       const now=performance.now(),seen=new Set()
       const save=(urls,first=false)=>{
         const fresh=urls.filter(u=>!seen.has(u)&&seen.add(u))
-        if(first||fresh.length)reg.active?.postMessage({kind:'save-159',url,used:fresh})
+        if(first||fresh.length)reg.active?.postMessage({kind:'save-160',url,used:fresh})
       }
       save(used(),true)
+      // A previous release may control the tab until the new worker claims it.
+      if(!reg.active?.scriptURL.endsWith('v=160'))navigator.serviceWorker.addEventListener('controllerchange',()=>{
+        seen.clear()
+        save(used(),true)
+      },{once:true})
       if('PerformanceObserver' in window){
         // The first photo may still be in flight when this tab is claimed.
         const early=new PerformanceObserver(batch=>{
@@ -1182,5 +1187,5 @@ POV 主观镜头/POV Point of View 人物视角|交代谁在看，再核对视�
   }
   schedule()
 })()</script>
-<!--polar-ready-159-->
+<!--polar-ready-160-->
 </body></html>

@@ -1,8 +1,8 @@
 // Installed only by the public build. Never intercept other GitHub sites,
 // downloads, video ranges, external URLs, form submissions or API calls.
 const scope=self.registration.scope
-const edition='159',prefix='polar:'+new URL(scope).pathname+':'
-const htmlName=prefix+'edition-'+edition,assetName=prefix+'assets-'+edition
+const edition='160',prefix='polar:'+new URL(scope).pathname+':'
+const htmlName=prefix+'edition-'+edition,assetName=prefix+'assets-159'
 const home=new URL('./',scope).href,stamp=new URL('./.saved-at',scope).href
 const allowed=/^(?:assets\/(?:[\w.-]+\/)*[\w.-]+\.(?:webp|avif|png|jpe?g|svg|woff2|js|css|json)|assets\/vibe\/app\.html|lab\/bear\.glb)$/
 const inSite=url=>url.startsWith(scope)&&allowed.test(url.slice(scope.length).split('?')[0])&&/^(?:[^?]+|[^?]+\?v=\d+(?:&app=(?:film|plan|prism|ops))?)$/.test(url)
@@ -95,7 +95,7 @@ self.addEventListener('fetch',event=>{
 // the browser's HTTP responses without re-downloading a queue of pictures.
 self.addEventListener('message',event=>{
   const {kind,url,used=[]}=event.data||{}
-  if(kind!=='save-159'||!event.source?.url.startsWith(scope)||!appUrl(url)||version(url)>Number(edition))return
+  if(kind!=='save-160'||!event.source?.url.startsWith(scope)||!appUrl(url)||version(url)>Number(edition))return
   event.waitUntil(quiet((async()=>{
     const c=await caches.open(htmlName)
     if(!await c.match(home)){
